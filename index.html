@@ -6,145 +6,196 @@
 <title>Sergio Méndez · Creative Portfolio</title>
 <meta name="description" content="Artista 2D y 3D, ingeniero multimedia. Diseño de personajes, fotografía, modelado 3D, diseño de marca y marketing.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#07050f;--card:#100b1f;--ink:#f1eaff;--muted:#a79bc7;--pink:#ff2bd6;--cyan:#00f0ff;--violet:#9d4dff;--lime:#b6ff3b}
+:root{color-scheme:dark;--bg:#0a0708;--card:#120c0e;--ink:#ece8ee;--muted:#a99fae;--crim:#c0183f;--crim2:#ff3b6b;--vio:#7a3fd1;--metal:linear-gradient(180deg,#fff 0%,#cfd4dc 38%,#6a717e 52%,#e8ebf0 74%,#99a0ac 100%)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;
-background:radial-gradient(60% 40% at 15% 0%,rgba(255,43,214,.18),transparent 70%),radial-gradient(50% 40% at 90% 10%,rgba(0,240,255,.16),transparent 70%),var(--bg);background-attachment:fixed}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
-background-image:linear-gradient(rgba(157,77,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(157,77,255,.18) 1px,transparent 1px);background-size:44px 44px;
--webkit-mask-image:linear-gradient(#000,transparent 70%);mask-image:linear-gradient(#000,transparent 70%)}
-header,nav,main,footer{position:relative;z-index:1}
+body{margin:0;color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.65;background:radial-gradient(70% 45% at 85% 0%,rgba(122,63,209,.28),transparent 70%),radial-gradient(70% 50% at 10% 100%,rgba(192,24,63,.28),transparent 70%),var(--bg);background-attachment:fixed}
 a{color:inherit}
-header{text-align:center;padding:80px 20px 44px}
-.frame{display:inline-block;padding:30px 54px;border:2px solid var(--cyan);border-radius:6px;
-box-shadow:0 0 8px var(--cyan),0 0 28px rgba(0,240,255,.55),inset 0 0 18px rgba(0,240,255,.25)}
-h1{margin:0;font-family:Orbitron,Inter,sans-serif;font-weight:900;font-size:clamp(2.2rem,8vw,4rem);letter-spacing:.14em;color:#fff;
-text-shadow:0 0 6px #fff,0 0 14px var(--cyan),0 0 32px var(--cyan),0 0 60px var(--violet);animation:flicker 6s infinite}
-.sub{font-family:Orbitron,sans-serif;font-weight:700;letter-spacing:.38em;margin:.3em 0 1em;color:var(--pink);text-shadow:0 0 8px var(--pink),0 0 24px var(--pink)}
-.by{display:inline-block;color:var(--lime);font-weight:600;padding:6px 18px;font-size:.85rem;letter-spacing:.14em;border:1px solid var(--lime);border-radius:3px;text-shadow:0 0 8px var(--lime);box-shadow:0 0 10px rgba(182,255,59,.45)}
-.role{margin-top:22px;color:var(--muted);letter-spacing:.08em}
-nav{position:sticky;top:0;background:rgba(7,5,15,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:12px;border-bottom:1px solid var(--violet);box-shadow:0 4px 24px rgba(157,77,255,.35);z-index:5}
-nav a{text-decoration:none;font-size:.72rem;font-weight:600;letter-spacing:.08em;color:var(--cyan);padding:6px 14px;border:1px solid var(--cyan);border-radius:999px;transition:.2s}
-nav a:nth-child(even){color:var(--pink);border-color:var(--pink)}
-nav a:hover{background:var(--cyan);color:#07050f;box-shadow:0 0 18px var(--cyan)}
-nav a:nth-child(even):hover{background:var(--pink);box-shadow:0 0 18px var(--pink)}
+header,nav,main,footer{position:relative;z-index:1}
+.orn{position:fixed;z-index:0;pointer-events:none;opacity:.17;filter:drop-shadow(0 0 14px rgba(192,24,63,.6))}
+.o1{width:300px;top:-50px;left:-90px;transform:rotate(-24deg)}
+.o2{width:260px;top:34vh;right:-80px;transform:rotate(22deg)}
+.o3{width:230px;bottom:6vh;left:-60px}
+.o4{width:200px;bottom:-40px;right:6vw;transform:rotate(-12deg)}
+.metal,h1,h2,.sub{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+header{text-align:center;padding:48px 20px 20px}
+.hero-orn{width:110px;height:150px;filter:drop-shadow(0 0 16px rgba(192,24,63,.7))}
+h1{font-family:Cinzel,Georgia,serif;font-weight:900;margin:8px 0 0;font-size:clamp(2.2rem,8vw,4.2rem);letter-spacing:.12em;filter:drop-shadow(0 2px 10px rgba(192,24,63,.55))}
+.sub{font-family:Cinzel,serif;font-weight:700;letter-spacing:.4em;font-size:1rem;margin:.2em 0 .6em}
+.by{color:var(--crim2);letter-spacing:.2em;font-size:.8rem;font-weight:600}
+.role{color:var(--muted);margin:10px 0 0}
+.div{display:block;width:min(600px,92%);height:auto;margin:14px auto}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:11px;background:rgba(10,7,8,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid #4a3a44;box-shadow:0 6px 24px rgba(192,24,63,.22)}
+nav a{text-decoration:none;font-size:.72rem;font-weight:600;letter-spacing:.1em;padding:6px 14px;border:1px solid #8a8f9c;color:#dfe3ea;transition:.2s}
+nav a:hover{background:var(--crim);border-color:var(--crim2);color:#fff;box-shadow:0 0 16px rgba(192,24,63,.7)}
 main{max-width:1000px;margin:0 auto;padding:0 20px 60px}
-section{padding-top:60px}
-h2{display:inline-block;font-family:Orbitron,sans-serif;font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 24px;padding:6px 22px;color:var(--pink);border:2px solid var(--pink);border-radius:4px;text-shadow:0 0 8px var(--pink);box-shadow:0 0 10px var(--pink),inset 0 0 10px rgba(255,43,214,.3)}
-h3{font-family:Orbitron,sans-serif;letter-spacing:.1em;color:var(--cyan);text-shadow:0 0 10px var(--cyan);font-size:1rem}
-.about{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:center}
-.about img{width:160px;border-radius:50%;aspect-ratio:1;object-fit:cover;display:block;border:2px solid var(--cyan);box-shadow:0 0 14px var(--cyan),0 0 40px rgba(0,240,255,.4)}
-.two,.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-.box{background:var(--card);padding:22px;border-radius:8px;border:1px solid var(--violet);box-shadow:0 0 14px rgba(157,77,255,.45),inset 0 0 20px rgba(157,77,255,.12)}
-.box h3{margin:0 0 8px;color:var(--lime);text-shadow:0 0 10px var(--lime)}
-.edu .box{text-align:center;border-color:var(--cyan);box-shadow:0 0 14px rgba(0,240,255,.45),inset 0 0 20px rgba(0,240,255,.1)}
-.edu b{font-family:Orbitron,sans-serif;color:var(--pink);text-shadow:0 0 10px var(--pink);font-size:1.3rem}
+section{padding-top:54px}
+h2{display:flex;align-items:center;gap:12px;font-family:Cinzel,serif;font-weight:700;font-size:1.3rem;letter-spacing:.14em;text-transform:uppercase;margin:0 0 20px}
+h2 .ic{width:34px;height:34px;flex:none;-webkit-text-fill-color:initial}
+h3{font-family:Cinzel,serif;letter-spacing:.1em;color:var(--crim2);font-size:1.02rem;margin:34px 0 14px}
+.box,.gallery figure,.card,.edu>div{background:var(--card);border:1px solid transparent;border-image:linear-gradient(135deg,#eef0f4,#6a717e 35%,#e3e6ec 60%,#7a1030) 1;box-shadow:0 0 22px rgba(192,24,63,.18)}
+.box{padding:22px}
+.box h4{margin:0 0 6px;font-family:Cinzel,serif;letter-spacing:.1em;color:#d9b6ff}
+.about{display:grid;grid-template-columns:170px 1fr;gap:26px;align-items:center}
+.about img{width:170px;aspect-ratio:3/4;object-fit:cover;display:block;border:1px solid #aeb4c0;outline:3px solid var(--crim);outline-offset:4px;box-shadow:0 0 28px rgba(192,24,63,.5)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.chips{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:.82rem;padding:5px 13px;border:1px solid #6a717e;background:rgba(122,63,209,.14)}
+.tl{border-left:2px solid #6a717e;margin-left:8px;padding-left:24px}
+.tl .it{position:relative;margin-bottom:24px}
+.tl .it::before{content:"";position:absolute;left:-33px;top:6px;width:14px;height:14px;transform:rotate(45deg);background:var(--metal);border:2px solid var(--crim)}
+.when{color:var(--crim2);font-weight:600;font-size:.82rem;letter-spacing:.12em}
+.it b{display:block;font-family:Cinzel,serif;letter-spacing:.06em}
+.it em{color:var(--muted);font-style:normal;font-size:.9rem}
+.it ul{margin:6px 0 0;padding-left:18px;color:#d3ccd6}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.edu>div{padding:20px;text-align:center}
+.edu b{font-family:Cinzel,serif;color:var(--crim2);font-size:1.1rem;letter-spacing:.1em}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
-.gallery figure{margin:0;background:var(--card);padding:8px;border-radius:8px;border:1px solid rgba(0,240,255,.5);box-shadow:0 0 10px rgba(0,240,255,.3);transition:.25s}
-.gallery figure:hover{transform:translateY(-4px) scale(1.02);border-color:var(--pink);box-shadow:0 0 12px var(--pink),0 0 34px rgba(255,43,214,.55)}
-.gallery img,.gallery video{width:100%;height:220px;object-fit:cover;display:block;border-radius:4px;cursor:zoom-in;background:#000}
+.gallery figure{margin:0;padding:8px;transition:.25s}
+.gallery figure:hover,.card:hover{transform:translateY(-4px);box-shadow:0 0 30px rgba(192,24,63,.55)}
+.gallery img,.gallery video{width:100%;height:220px;object-fit:cover;display:block;background:#000;cursor:zoom-in}
 .gallery video{cursor:default}
-.logos img{object-fit:contain;background:#fff}
-.skills figcaption{text-align:center;font-family:Orbitron,sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.18em;padding-top:8px;color:var(--lime);text-shadow:0 0 8px var(--lime)}
-#lb{position:fixed;inset:0;background:rgba(4,2,10,.94);display:none;align-items:center;justify-content:center;padding:20px;z-index:20;cursor:zoom-out}
-#lb img{max-width:100%;max-height:100%;border-radius:6px;border:2px solid var(--cyan);box-shadow:0 0 30px var(--cyan)}
-footer{text-align:center;padding:56px 20px 80px;border-top:1px solid var(--pink);box-shadow:0 -6px 30px rgba(255,43,214,.3);background:rgba(16,11,31,.85)}
-footer h2{margin-bottom:12px}
-.cta{font-family:Orbitron,sans-serif;font-size:1.5rem;font-weight:700;margin:0;color:#fff;text-shadow:0 0 6px #fff,0 0 18px var(--violet),0 0 36px var(--pink)}
-.links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:22px}
-.links a{color:var(--cyan);padding:9px 22px;border:2px solid var(--cyan);border-radius:4px;text-decoration:none;font-weight:600;box-shadow:0 0 10px var(--cyan),inset 0 0 10px rgba(0,240,255,.25);text-shadow:0 0 8px var(--cyan);transition:.2s}
-.links a:last-child{color:var(--pink);border-color:var(--pink);box-shadow:0 0 10px var(--pink),inset 0 0 10px rgba(255,43,214,.25);text-shadow:0 0 8px var(--pink)}
-.links a:hover{background:var(--cyan);color:#07050f;text-shadow:none}
-.links a:last-child:hover{background:var(--pink)}
-@keyframes flicker{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.78}}
-@media(prefers-reduced-motion:reduce){h1{animation:none}html{scroll-behavior:auto}.gallery figure{transition:none}}
-@media(max-width:560px){.about{grid-template-columns:1fr;text-align:center}.about img{margin:auto}.frame{padding:22px 24px}}
+.skills figcaption{text-align:center;font-family:Cinzel,serif;font-weight:700;font-size:.72rem;letter-spacing:.2em;padding-top:8px;color:#d9b6ff}
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{padding:8px;transition:.25s;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;display:block}
+.card .tx{padding:12px 8px 8px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card b{font-family:Cinzel,serif;letter-spacing:.08em;font-size:1.05rem}
+.card p{margin:0;color:var(--muted);font-size:.88rem;flex:1}
+.btn{align-self:flex-start;text-decoration:none;font-weight:600;font-size:.82rem;letter-spacing:.08em;padding:7px 16px;border:1px solid var(--crim2);color:#fff;background:linear-gradient(180deg,#c0183f,#6d0b24);transition:.2s}
+.btn:hover{box-shadow:0 0 18px rgba(255,59,107,.7)}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+#lb{position:fixed;inset:0;background:rgba(5,3,4,.95);display:none;align-items:center;justify-content:center;padding:20px;z-index:20;cursor:zoom-out}
+#lb img{max-width:100%;max-height:100%;border:2px solid #aeb4c0;box-shadow:0 0 36px rgba(192,24,63,.7)}
+footer{text-align:center;padding:40px 20px 80px;border-top:1px solid #4a3a44;background:rgba(18,12,14,.88)}
+.cta{font-family:Cinzel,serif;font-size:1.6rem;font-weight:700;margin:6px 0;letter-spacing:.08em}
+.links{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0 14px}
+.loc{color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery figure,.card{transition:none}}
+@media(max-width:560px){.about{grid-template-columns:1fr;text-align:center}.about img{margin:auto}.orn{opacity:.11}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6fa"/><stop offset=".25" stop-color="#9aa1ad"/><stop offset=".45" stop-color="#3d414b"/><stop offset=".6" stop-color="#dfe3ea"/><stop offset=".8" stop-color="#7d8491"/><stop offset="1" stop-color="#f0f2f6"/></linearGradient>
+<linearGradient id="crim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3b6b"/><stop offset="1" stop-color="#8c0f2f"/></linearGradient>
+<path id="sp" d="M0 0 L9 48 C24 38 42 32 62 30 C52 46 40 56 26 62 C34 80 40 96 36 118 C26 104 16 96 10 92 L5 150 L0 258 Z" fill="url(#metal)" stroke="url(#crim)" stroke-width="2.5"/>
+<g id="spear"><use href="#sp"/><use href="#sp" transform="scale(-1 1)"/><path d="M0 64 C14 70 24 84 20 104 M0 64 C-14 70 -24 84 -20 104" fill="none" stroke="#c0183f" stroke-width="3"/><path d="M0 40 L5 62 L0 84 L-5 62Z" fill="#7a1030" stroke="#e3e6ec" stroke-width="1.5"/></g>
+<path id="lg" d="M0 -36 L6 -72 L0 -98 L-6 -72Z"/><path id="sh" d="M0 -36 L4 -58 L0 -72 L-4 -58Z"/>
+<g id="sun"><g fill="url(#metal)" stroke="url(#crim)" stroke-width="1.5"><use href="#lg"/><use href="#lg" transform="rotate(90)"/><use href="#lg" transform="rotate(180)"/><use href="#lg" transform="rotate(270)"/><use href="#sh" transform="rotate(45)"/><use href="#sh" transform="rotate(135)"/><use href="#sh" transform="rotate(225)"/><use href="#sh" transform="rotate(315)"/></g><circle r="30" fill="none" stroke="url(#metal)" stroke-width="7"/><circle r="20" fill="#2a0612" stroke="url(#crim)" stroke-width="2"/><path d="M0 -13 L3 0 L0 13 L-3 0Z M-13 0 L0 3 L13 0 L0 -3Z" fill="url(#metal)"/></g>
+<g id="fh" fill="none" stroke="#b8bec9" stroke-width="2" stroke-linecap="round"><path d="M276 30 C262 30 256 14 236 14 C214 14 206 36 224 38 C238 39 240 26 230 24"/><path d="M256 30 H70" stroke="#8a90a0" stroke-width="1.2"/><path d="M200 30 C190 20 176 20 168 30 C176 40 190 40 200 30" stroke="#c0183f"/><path d="M130 30 L100 23 L110 30 L100 37Z" fill="#c0183f" stroke="none"/></g>
+<g id="flo"><use href="#fh"/><use href="#fh" transform="translate(600 0) scale(-1 1)"/><path d="M300 2 L314 30 L300 58 L286 30Z" fill="url(#metal)" stroke="#c0183f" stroke-width="1.5"/></g>
+</defs></svg>
+
+<svg class="orn o1" viewBox="-100 0 200 260"><use href="#spear"/></svg>
+<svg class="orn o2" viewBox="-100 0 200 260"><use href="#spear"/></svg>
+<svg class="orn o3" viewBox="-100 -100 200 200"><use href="#sun"/></svg>
+<svg class="orn o4" viewBox="-100 0 200 260"><use href="#spear"/></svg>
+
 <header>
-  <div class="frame">
-    <h1>CREATIVE</h1>
-    <div class="sub">PORTFOLIO</div>
-    <div class="by">POR SERGIO MÉNDEZ</div>
-  </div>
+  <svg class="hero-orn" viewBox="-100 0 200 260"><use href="#spear"/></svg>
+  <h1>CREATIVE</h1>
+  <div class="sub">PORTFOLIO</div>
+  <div class="by">POR SERGIO ALBERTO MÉNDEZ</div>
   <p class="role">Artista 2D y 3D · Ingeniero multimedia</p>
+  <svg class="div" viewBox="0 0 600 60"><use href="#flo"/></svg>
 </header>
 <nav>
-  <a href="#about">ACERCA DE MÍ</a><a href="#vision">VISIÓN / MISIÓN</a><a href="#skills">HABILIDADES</a>
-  <a href="#edu">FORMACIÓN</a><a href="#portfolio">PORTFOLIO</a><a href="#contact">CONTACTO</a>
+  <a href="#perfil">PERFIL</a><a href="#vision">VISIÓN</a><a href="#skills">HABILIDADES</a><a href="#exp">EXPERIENCIA</a><a href="#edu">FORMACIÓN</a><a href="#portfolio">PORTFOLIO</a><a href="#contact">CONTACTO</a>
 </nav>
 <main>
-  <section id="about">
-    <h2>Introducción</h2>
+  <section id="perfil">
+    <h2><svg class="ic" viewBox="-100 -100 200 200"><use href="#sun"/></svg>Sobre mí</h2>
     <div class="about">
       <img src="assets/about-slide03-1.jpg" alt="Sergio Méndez">
-      <p>Ingeniero multimedia con énfasis en arte 2D, 3D, creación de personajes, animación y diseño gráfico.</p>
+      <div>
+        <p>Estudiante de último semestre de Ingeniería Multimedia, con trayectoria enfocada en dibujo y animación 2D, modelado y animación 3D, diseño de personajes y diseño de marca.</p>
+        <p>Me apasiona el arte y siempre busco la mejor manera de transmitir mis ideas al público. También me gusta ayudar a la gente a plasmar sus ideas en arte 2D y 3D, enfocándome en la estética y la funcionalidad.</p>
+        <p>Trabajar en el proyecto de identidad visual de la marca Red_Nacer me permitió mejorar mis habilidades en marketing, posicionamiento de marca y edición de video.</p>
+      </div>
     </div>
+    <div class="box" style="margin-top:20px"><h4>MIS EXPECTATIVAS</h4>Busco crecer en una empresa que me ayude a mejorar la manera en la que expreso mis ideas al mundo, poniendo en práctica mis habilidades de diseño y afianzando mis conocimientos en el área de experiencia de usuario.</div>
   </section>
 
   <section id="vision">
-    <h2>Visión y misión</h2>
+    <h2><svg class="ic" viewBox="-100 -100 200 200"><use href="#sun"/></svg>Visión y misión</h2>
     <div class="two">
-      <div class="box"><h3>VISIÓN</h3><p>Ser un ingeniero multimedia capaz de crear experiencias digitales innovadoras que integren tecnología, arte y narrativa, aportando soluciones visuales e interactivas que conecten con las personas y generen impacto.</p></div>
-      <div class="box"><h3>MISIÓN</h3><p>Diseñar y desarrollar proyectos multimedia que combinen programación, diseño visual y pensamiento creativo, utilizando herramientas y tecnologías actuales para transformar ideas en experiencias digitales funcionales, estéticas y significativas, manteniendo un aprendizaje constante y una búsqueda continua de calidad e innovación.</p></div>
+      <div class="box"><h4>VISIÓN</h4><p>Ser un ingeniero multimedia capaz de crear experiencias digitales innovadoras que integren tecnología, arte y narrativa, aportando soluciones visuales e interactivas que conecten con las personas y generen impacto.</p></div>
+      <div class="box"><h4>MISIÓN</h4><p>Diseñar y desarrollar proyectos multimedia que combinen programación, diseño visual y pensamiento creativo, utilizando herramientas y tecnologías actuales para transformar ideas en experiencias digitales funcionales, estéticas y significativas, manteniendo un aprendizaje constante y una búsqueda continua de calidad e innovación.</p></div>
     </div>
   </section>
 
   <section id="skills">
-    <h2>Habilidades personales</h2>
+    <h2><svg class="ic" viewBox="-100 -100 200 200"><use href="#sun"/></svg>Habilidades</h2>
     <div class="gallery skills">
-      <figure><img src="assets/skills-slide05-1.jpg" alt="Arte"><figcaption>ART</figcaption></figure>
-      <figure><img src="assets/skills-slide05-2.jpg" alt="Diseñador gráfico"><figcaption>GRAPHIC DESIGNER</figcaption></figure>
-      <figure><img src="assets/skills-slide05-3.jpg" alt="Fotografía"><figcaption>PHOTOGRAPHY</figcaption></figure>
+      <figure><img src="assets/skills-slide05-1.jpg" alt="Arte"><figcaption>ARTE</figcaption></figure>
+      <figure><img src="assets/skills-slide05-2.jpg" alt="Diseño gráfico"><figcaption>DISEÑO GRÁFICO</figcaption></figure>
+      <figure><img src="assets/skills-slide05-3.jpg" alt="Fotografía"><figcaption>FOTOGRAFÍA</figcaption></figure>
+    </div>
+    <ul class="chips">
+      <li>Comunicación verbal y escrita efectiva</li><li>Atención y servicio al cliente</li><li>Escucha activa</li>
+      <li>Atención multicanal (teléfono, chat y correo)</li><li>Adaptabilidad y aprendizaje rápido</li><li>Tolerancia al estrés y trabajo bajo presión</li>
+    </ul>
+  </section>
+
+  <section id="exp">
+    <h2><svg class="ic" viewBox="-100 -100 200 200"><use href="#sun"/></svg>Experiencia</h2>
+    <div class="tl">
+      <div class="it"><span class="when">2021 – ACTUALMENTE</span><b>Trabajo independiente</b><em>Diseño y propuestas de marca</em>
+        <p>Durante mi formación universitaria he apoyado el desarrollo de pruebas de diseño en las clases de Diseño 2, Diseño 3 y Marketing Digital, creando propuestas de marca como “Color Studio”, “Geekverse” y “Teseract Studio”. En la clase de Gestión Empresarial de Proyectos participé en el mejoramiento de la imagen de la empresa Red_Nacer.</p></div>
+      <div class="it"><span class="when">2019 – 2021</span><b>Academia de inglés English Academy</b><em>Profesor de apoyo</em>
+        <ul><li>Apoyo en la planeación y realización de clases para grupos de inglés básico, medio y avanzado.</li><li>Desarrollo de clases personalizadas de speaking y refuerzo.</li></ul></div>
+      <div class="it"><span class="when">2018 · CAJICÁ, CUNDINAMARCA</span><b>Exposición itinerante “Mujeres ocultas del Bicentenario”</b><em>Diseñador junior</em>
+        <p>Apoyé diversas tareas de una exposición presentada en varias ciudades de Colombia:</p>
+        <ul><li>Creación de contenido (animación 2D y edición de video)</li><li>Creación de escenarios</li><li>Investigación y documentación del proceso de la exposición</li></ul></div>
     </div>
   </section>
 
   <section id="edu">
-    <h2>Transfondo educativo</h2>
+    <h2><svg class="ic" viewBox="-100 -100 200 200"><use href="#sun"/></svg>Formación e idiomas</h2>
     <div class="edu">
-      <div class="box"><b>2014</b><h3 style="display:block;color:var(--ink);text-shadow:none">TÉCNICO EN DISEÑO GRÁFICO</h3>Institución Educativa Técnico Industrial “Julio Flórez”</div>
-      <div class="box"><b>2021</b><h3 style="display:block;color:var(--ink);text-shadow:none">INGENIERÍA MULTIMEDIA</h3>Universidad Militar Nueva Granada</div>
+      <div><b>2021 – ACTUALMENTE</b><p style="margin:.4em 0 0"><strong>Ingeniería Multimedia</strong><br>Universidad Militar Nueva Granada</p></div>
+      <div><b>2014 – 2019</b><p style="margin:.4em 0 0"><strong>Bachiller Técnico en Diseño Gráfico</strong><br>Institución Técnico Industrial Julio Flórez</p></div>
     </div>
+    <ul class="chips"><li>Español · nativo</li><li>Inglés · avanzado</li><li>Francés · básico</li><li>Alemán · básico</li></ul>
   </section>
 
   <section id="portfolio">
-    <h2>Portfolio</h2>
+    <h2><svg class="ic" viewBox="-100 -100 200 200"><use href="#sun"/></svg>Portfolio</h2>
+
+    <h3>Diseño de marca</h3>
+    <div class="brands">
+      <div class="card"><a href="https://canva.link/7i6np1ml437vef2" target="_blank" rel="noopener"><img src="assets/diseno-de-marca-rednacer.jpg" alt="Manual de marca Red_Nacer"></a>
+        <div class="tx"><b>Red_Nacer</b><p>Manual de marca y mejoramiento de la identidad visual de la Red de Acompañamiento Integral.</p><a class="btn" href="https://canva.link/7i6np1ml437vef2" target="_blank" rel="noopener">VER EN CANVA</a></div></div>
+      <div class="card"><a href="https://canva.link/2r3jk80d1ajyljw" target="_blank" rel="noopener"><img src="assets/diseno-de-marca-slide14-2.png" alt="Manual de identidad Color Estudios 2024"></a>
+        <div class="tx"><b>Color Estudios</b><p>Manual de identidad corporativa, 2024. Propuesta de marca académica.</p><a class="btn" href="https://canva.link/2r3jk80d1ajyljw" target="_blank" rel="noopener">VER EN CANVA</a></div></div>
+      <div class="card"><a href="https://canva.link/j8ygptc5bi6fbwd" target="_blank" rel="noopener"><img src="assets/diseno-de-marca-geekverse.jpg" alt="Guía de marca Geekverse"></a>
+        <div class="tx"><b>Geekverse</b><p>Logotipo y guía de marca con estética geek, en negro y morado.</p><a class="btn" href="https://canva.link/j8ygptc5bi6fbwd" target="_blank" rel="noopener">VER EN CANVA</a></div></div>
+    </div>
+    <p class="note">También desarrollé la propuesta de marca “Teseract Studio”.</p>
 
     <h3>Diseño de personajes</h3>
     <div class="gallery">
-      <figure><img src="assets/personajes-slide08-1.jpg" alt="Diseño de personajes"></figure>
-      <figure><img src="assets/personajes-slide08-2.jpg" alt="Diseño de personajes"></figure>
-      <figure><img src="assets/personajes-slide09-1.jpg" alt="Diseño de personajes"></figure>
-      <figure><img src="assets/personajes-slide09-2.jpg" alt="Diseño de personajes"></figure>
-      <figure><img src="assets/personajes-slide10-1.jpg" alt="Diseño de personajes"></figure>
-      <figure><img src="assets/personajes-slide10-2.jpg" alt="Diseño de personajes"></figure>
+      <figure><img src="assets/personajes-slide08-1.jpg" alt="Diseño de personajes"></figure><figure><img src="assets/personajes-slide08-2.jpg" alt="Diseño de personajes"></figure>
+      <figure><img src="assets/personajes-slide09-1.jpg" alt="Diseño de personajes"></figure><figure><img src="assets/personajes-slide09-2.jpg" alt="Diseño de personajes"></figure>
+      <figure><img src="assets/personajes-slide10-1.jpg" alt="Diseño de personajes"></figure><figure><img src="assets/personajes-slide10-2.jpg" alt="Diseño de personajes"></figure>
     </div>
 
-    <h3 style="margin-top:36px">Fotografía</h3>
+    <h3>Fotografía</h3>
     <div class="gallery">
-      <figure><img src="assets/fotografia-slide11-1.jpg" alt="Fotografía"></figure>
-      <figure><img src="assets/fotografia-slide11-2.jpg" alt="Fotografía"></figure>
-      <figure><img src="assets/fotografia-slide12-1.jpg" alt="Fotografía"></figure>
-      <figure><img src="assets/fotografia-slide12-2.jpg" alt="Fotografía"></figure>
+      <figure><img src="assets/fotografia-slide11-1.jpg" alt="Fotografía"></figure><figure><img src="assets/fotografia-slide11-2.jpg" alt="Fotografía"></figure>
+      <figure><img src="assets/fotografia-slide12-1.jpg" alt="Fotografía"></figure><figure><img src="assets/fotografia-slide12-2.jpg" alt="Fotografía"></figure>
     </div>
 
-    <h3 style="margin-top:36px">Modelado 3D</h3>
+    <h3>Modelado 3D</h3>
     <div class="gallery">
-      <figure><img src="assets/modelado-3d-slide13-1.jpg" alt="Modelado 3D"></figure>
-      <figure><img src="assets/modelado-3d-slide13-2.jpg" alt="Modelado 3D"></figure>
+      <figure><img src="assets/modelado-3d-slide13-1.jpg" alt="Modelado 3D"></figure><figure><img src="assets/modelado-3d-slide13-2.jpg" alt="Modelado 3D"></figure>
     </div>
 
-    <h3 style="margin-top:36px">Diseño de marca</h3>
-    <div class="gallery logos">
-      <figure><img src="assets/diseno-de-marca-slide14-1.png" alt="Logo Geek Verse"></figure>
-      <figure><img src="assets/diseno-de-marca-slide14-2.png" alt="Manual de identidad Color Estudios 2024"></figure>
-    </div>
-
-    <h3 style="margin-top:36px">Marketing</h3>
+    <h3>Marketing y video</h3>
     <div class="gallery">
       <figure><video controls preload="none" poster="assets/marketing-01-poster.jpg" src="assets/marketing-01.mp4"></video></figure>
       <figure><video controls preload="none" poster="assets/marketing-02-poster.jpg" src="assets/marketing-02.mp4"></video></figure>
@@ -157,13 +208,16 @@ footer h2{margin-bottom:12px}
 </main>
 
 <footer id="contact">
-  <h2>Gracias</h2>
-  <p class="cta">Let’s work together</p>
+  <svg class="div" viewBox="0 0 600 60"><use href="#flo"/></svg>
+  <h2 style="justify-content:center">Gracias</h2>
+  <p class="cta metal">Let’s work together</p>
   <p>Espero poder ser parte de este increíble grupo y aportar con mis habilidades.</p>
   <div class="links">
-    <a href="mailto:sealmenbu955872@gmail.com">Email</a>
-    <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/sergio-alberto-mendez-burgos-591150385">LinkedIn</a>
+    <a class="btn" href="mailto:sealmenbu955872@gmail.com">EMAIL</a>
+    <a class="btn" href="tel:+573042490902">+57 304 249 0902</a>
+    <a class="btn" href="https://www.linkedin.com/in/sergio-alberto-mendez-burgos-591150385" target="_blank" rel="noopener">LINKEDIN</a>
   </div>
+  <div class="loc">Cajicá, Cundinamarca · Colombia</div>
 </footer>
 
 <div id="lb"><img alt=""></div>
